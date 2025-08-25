@@ -1,0 +1,183 @@
+/* div.main {
+  height: 338.822998046875px;
+  width: 290px;
+  background-color: white;
+  margin-top:    200px;
+  margin: auto;
+  position: absolute;
+}
+
+div.h1 {
+  display: flex;
+  gap: 160px;
+
+}
+
+div.h2 {
+  display: flex;
+  gap: 70px;
+}
+
+.t2 {
+  color: #8E8E8E;
+}
+
+.t4 {
+  color: #8E8E8E;
+}
+
+.h3 {
+  color: #B600D1;
+}
+
+div.text {
+  margin-top: 50px;
+  margin-left: 15px;
+}
+
+div.icon {
+  position: relative;
+  top: -130px;
+  left: 110px;
+
+} */
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+body{
+  display: flex;
+  flex-wrap: wrap; gap: 30px 20px
+
+  ;
+  margin: 25px;
+  justify-content: center;
+  
+}
+
+
+div.container {
+  display: flex;
+  flex-direction: column;
+
+  width: 290px;
+  height: 335px;
+  
+  font-family: "Jost", sans-serif;
+  box-sizing: border-box;
+  border-radius: 12px;
+  position: relative;
+  background-color: white;
+}
+
+
+body{
+  background-color: #f3f0f0;
+}
+
+
+.l1 .left {
+  font-weight: 600;
+  font-size: 20px;
+  color: #121212;
+}
+
+.top img {
+  width: 290px;
+  height: 207px;
+  border: 1px solid;
+  border-radius: 15px;
+  position: relative;
+}
+
+.l1,
+.l2,
+.l3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+
+.bottom .l1 .right {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.fifty {
+  font-size: 14px;
+  font-weight: 500;
+  color: #8E8E8E;
+}
+
+.l2 .left {
+  font-size: 16px;
+  font-weight: 500;
+  color: #4A4949;
+}
+
+.l2 .right {
+  font-size: 16px;
+  font-weight: 500;
+  color: #AAAAAA;
+}
+
+.l2 {
+  margin-top: 4px;
+}
+
+.l3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #B600D1;
+  margin-top: 8px;
+}
+
+.l1 {
+  margin-top: 30px;
+}
+
+.icon {
+  position: relative;
+  top: 2px;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  width: 205.75px;
+  background-color: #2636D9;
+  border-radius: 30px;
+  padding: 8px 5px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #FFFFFF;
+  gap: 20px;
+  position: absolute;
+  right: 0;
+  top: -13px;
+  z-index: 1;
+}
+
+.duck {
+  position: relative;
+  display: flex;
+  /* margin: auto; */
+  border: 8px solid white;
+  border-radius: 50px;
+}
+
+.tick {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.parent{
+  position: absolute;
+bottom: 80px;
+align-self: center;
+}
